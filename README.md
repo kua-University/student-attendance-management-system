@@ -17,7 +17,7 @@ To develop a simple and reliable student attendance management system that allow
 - Manages and prioritizes the Product Backlog.
 - Clarifies project requirements.
 
-### Scrum Master
+### Scrum Master 
 - **Habib Abdi**
 - Facilitates Scrum activities.
 - Supports team collaboration.
@@ -77,4 +77,4 @@ student-attendance-management-system/
 
 ## 9. Team Collaboration
 
-All team members contribute to the project through assigned tasks, feature branches, GitHub Issues, and Pull Requests.
+All team members contribute to the project through assigned tasks, feature branches, GitHub Issues, and Pull Request.
