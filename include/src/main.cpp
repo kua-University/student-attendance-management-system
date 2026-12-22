@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
-#include "../../student.H"
+#include "../student.H"
 
 using namespace std;
 
@@ -32,18 +32,6 @@ void registerStudent(vector<Student>& students) {
     cout << "Student registered successfully!\n";
 }
 
-void displayStudents(const vector<Student>& students) {
-    if (students.empty()) {
-        cout << "No students registered yet.\n";
-        return;
-    }
-
-    cout << "\n--- Registered Students ---\n";
-    for (const auto& student : students) {
-        cout << "ID: " << student.id << " | Name: " << student.name << "\n";
-    }
-}
-
 int main() {
     vector<Student> students;
     int choice;
@@ -51,15 +39,12 @@ int main() {
     do {
         cout << "\n--- Student Attendance Management System ---\n";
         cout << "1. Register Student\n";
-        cout << "2. Display Registered Students\n";
         cout << "0. Exit\n";
         cout << "Enter choice: ";
         cin >> choice;
 
         if (choice == 1) {
             registerStudent(students);
-        } else if (choice == 2) {
-            displayStudents(students);
         }
     } while (choice != 0);
 
